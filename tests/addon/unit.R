@@ -768,7 +768,7 @@ local({
   writeLines(c("<scenario>", i4(1, "<modeltime>"), lf(2, "start-year", 1975, ' time-step="15"'), lf(2, "inter-year", 2005, ' time-step="5"'), lf(2, "end-year", 2025),
                lf(2, "final-calibration-year", 2021), i4(1, "</modeltime>"), "</scenario>"), ft)
   for (f in c(fb, fp[1:2])) writeLines("<scenario></scenario>", f)
-  rt <- paste0("/", sub("^[A-Za-z]:/", "", normalizePath(d, "/")), "/", basename(fp[4]))   # starts with /: read from the configuration's drive
+  rt <- paste0("/", sub("^([A-Za-z]:)?/", "", normalizePath(d, "/")), "/", basename(fp[4]))   # starts with one /: read from the configuration's drive (Windows) or the root (elsewhere)
   writeLines(c("<BatchRunner>", i4(1, '<ComponentSet name="base">'), i4(2, '<FileSet name="GCAM_">'), sprintf('            <Value name="climate">%s</Value>', basename(fp[2])),
                sprintf('            <Value name="elec_water_base">%s</Value>', nb), i4(2, "</FileSet>"), i4(1, "</ComponentSet>"),
                i4(1, "<runner-set>"), sprintf("        <Value>%s</Value>", basename(fp[1])), i4(1, "</runner-set>"), "</BatchRunner>"), fq)
@@ -868,9 +868,9 @@ local({
   if (!all(file.exists(vx))) cat("SKIP config_components on the vanilla configurations (", vx[1], " not found)\n", sep = "") else {
     v <- config_components(vx[1], "electricity_water.xml"); xd <- xml2::read_xml(vx[1])
     tx <- c(utils::tail(xml2::xml_text(xml2::xml_find_all(xd, "/*/Files/*[@name='xmlInputFileName']")), 1), xml2::xml_text(xml2::xml_find_all(xd, "/*/ScenarioComponents/*")))
-    check(sprintf("config_components: %s: %d files in xml2's order, the base file, the absent solver file kept, vanilla model years", basename(vx[1]), length(tx)),
+    check(sprintf("config_components: %s: %d files in xml2's order, the base file, the solver file kept whether or not it exists, vanilla model years", basename(vx[1]), length(tx)),
           identical(v$text, tx) && identical(v$path, normalizePath(file.path(dirname(vx[1]), tx), "/", mustWork = FALSE)) && basename(v$path[v$b]) == "electricity_water.xml" &&
-            "cal_broyden_config.xml" %in% basename(v$path[!file.exists(v$path)]) && !length(v$batch) &&
+            "cal_broyden_config.xml" %in% basename(v$path) && !length(v$batch) &&
             identical(v$years, c(1975L, 1990L, 2005L, 2010L, 2015L, 2021L, seq(2025L, 2100L, 5L))))
     xs <- xml2::read_xml(vx[2]); bf <- file.path(dirname(vx[2]), xml2::xml_text(xml2::xml_find_all(xs, "/*/Files/*[@name='BatchFileName']")))
     bt <- xml2::xml_text(xml2::xml_find_all(xml2::read_xml(bf), "/*/ComponentSet/FileSet/Value")); v <- config_components(vx[2])
