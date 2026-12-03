@@ -237,6 +237,13 @@ small edits took 8.9 s (`driver_drake()`: 25.2 s) for an income-elasticity CSV, 
 kept) for a `constants.R` value, and 11.5 s (36.9 s) for low / mid / high PV capacity factors. One run each, on one
 computer. Figures, captions and the edit-test scripts are in `tests/`.
 
+On a Linux server (AMD Ryzen 9 9950X3D, 16 cores, 91 GB, R 4.6.2), a full build took 8.9 min (`driver_drake()`:
+13.5 min), and 11.1 min (15.8 min) when limited to 4 cores and 8 GB of memory; all 221 files were again
+byte-identical. Rebuilds after the same edits took 2.1 s (`driver_drake()`: 6.5 s) for the income-elasticity CSV,
+2.1 s for the `constants.R` value (`driver_drake()` kept the previous value), and 3.2 s (10.4 s) for the PV versions.
+Sent to a running `persistent_minaj()` worker, the same edits took 1.3 s, 2.1 s and 1.5 s. With 4 cores and 8 GB,
+each time was within 0.6 s of these. One run each.
+
 minaj runs JGCRI's gcamdata (https://github.com/JGCRI/gcam-core); its interface follows rOpenSci's drake
 (https://github.com/ropensci/drake).
 
