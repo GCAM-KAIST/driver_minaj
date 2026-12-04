@@ -15,6 +15,7 @@ Depends: R (>= 4.1)
 Imports: callr, digest, httpuv, jsonlite, pkgload, ps, stats, tibble, tools, utils, xml2
 Suggests: drake, testthat (>= 3.0.0)
 Config/testthat/edition: 3
-SystemRequirements: Java (8 or later) to write XML files; bash and curl for
-    the pm client
+SystemRequirements: C++17; Java (8 or later) only for option minaj.xml_writer
+    = "java" or "both", or a gcamdata tree with its own XML writer; bash and
+    curl for the pm client
 Config/roxygen2/version: 8.1.0

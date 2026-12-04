@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="USA">
+            <sector name="s">
+                <period vintage="1990" year="2005">
+                    <value>2</value>
+                </period>
+                <period vintage="1990" year="2010">
+                    <value>3</value>
+                </period>
+            </sector>
+        </region>
+    </world>
+</scenario>

@@ -1,5 +1,5 @@
 test_that("addon_minaj writes an add-on that turns the base file into the override", {
-  skip_if_no_java(); open_mini()
+  open_mini()
   ov <- list(L200.StubTechCoef = function(d) { d$coefficient[d$stub.technology == "heat pump"] <- 0.5; d },
              "mini/A100.base" = function(d) { d$`2015`[d$region == "South"] <- 9; d })
   r <- suppressMessages(addon_minaj("mini.xml", ov))

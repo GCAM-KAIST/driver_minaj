@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="United_States">
+            <sector name="sX">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+            </sector>
+            <sector name="s1">
+                <period year="2005">
+                    <value>3</value>
+                </period>
+            </sector>
+        </region>
+        <region name="EU">
+            <sector name="sX">
+                <period year="2005">
+                    <value>2</value>
+                </period>
+            </sector>
+        </region>
+    </world>
+</scenario>

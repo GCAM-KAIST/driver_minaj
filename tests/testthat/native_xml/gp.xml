@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="USA">
+            <sector name="s1">
+                <tech name="t1"/>
+                <tech name="t2"/>
+            </sector>
+            <sector name="gpsector">
+                <gptech name="g1"/>
+                <gptech name="g2"/>
+            </sector>
+        </region>
+        <region name="EU">
+            <sector name="s1">
+                <tech name="t1"/>
+            </sector>
+            <sector name="gpsector">
+                <gptech name="g3"/>
+            </sector>
+        </region>
+    </world>
+</scenario>

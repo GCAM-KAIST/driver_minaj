@@ -1,0 +1,2 @@
+# The native XML writer (native_xml.cpp) is C++17.
+CXX_STD = CXX17

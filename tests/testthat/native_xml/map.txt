@@ -1,0 +1,17 @@
+INPUT_TABLE
+Variable ID
+T_MAP
+
+from, to
+nameUSA, United_States
+USA&&namesX, sectorX
+
+INPUT_TABLE
+Variable ID
+T_BASIC
+
+region, sector, year, value
+USA, sX, 2005, 1
+EU, sX, 2005, 2
+USA, s1, 2005, 3
+

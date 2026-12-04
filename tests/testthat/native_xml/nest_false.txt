@@ -1,0 +1,8 @@
+INPUT_TABLE
+Variable ID
+T_NEST,subsector/nesting-subsector/3/false
+
+region, sector, n0, n1, subsector, value
+USA, s1, nA, mA, sub1, 5
+USA, s1, nA, mB, sub2, 6
+

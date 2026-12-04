@@ -3,7 +3,7 @@
 make_status <- function(...) suppressMessages(make_minaj(...))$status
 
 test_that("make_minaj converts an XML file once, then finds it unchanged or copies it from the store", {
-  skip_if_no_java(); open_mini()
+  open_mini()
   r <- suppressMessages(make_minaj("mini.xml"))
   expect_identical(r$status, "converted")
   x <- readLines(r$file)
@@ -17,7 +17,7 @@ test_that("make_minaj converts an XML file once, then finds it unchanged or copi
 })
 
 test_that("an override is written as <stem>_override.xml and leaves the base file alone", {
-  skip_if_no_java(); open_mini()
+  open_mini()
   b <- suppressMessages(make_minaj("mini.xml"))$file; md5 <- tools::md5sum(b)
   o <- suppressMessages(make_minaj("mini.xml", override = list("mini/A200.coef" = function(d) { d$coefficient <- d$coefficient * 2; d })))
   expect_identical(basename(o$file), "mini_override.xml")
@@ -26,7 +26,7 @@ test_that("an override is written as <stem>_override.xml and leaves the base fil
 })
 
 test_that("status_minaj and promote_minaj", {
-  skip_if_no_java(); root <- open_mini()
+  root <- open_mini()
   suppressMessages(make_minaj("mini.xml"))
   s <- suppressMessages(status_minaj())
   expect_identical(c(s$results, s$file), c("current", "stale", "current", "unknown"))
@@ -48,7 +48,7 @@ test_that("status_minaj and promote_minaj", {
 })
 
 test_that("a changed XML header file converts again; the memory floor stops a conversion and leaves no record", {
-  skip_if_no_java(); open_mini()
+  open_mini()
   suppressMessages(make_minaj("mini.xml"))
   edit_mini("inst/extdata/mi_headers/ModelInterface_headers.txt", function(x) c(x, "##, one more comment line"))
   op <- options(minaj.ram_floor_gb = 1e6)
@@ -59,7 +59,6 @@ test_that("a changed XML header file converts again; the memory floor stops a co
 })
 
 test_that("driver_minaj writes the same files one at a time and with background writers", {
-  skip_if_no_java()
   build <- function(workers, floor = getOption("minaj.ram_floor_gb")) {
     open_mini(); op <- options(minaj.xml_workers = workers, minaj.ram_floor_gb = floor); on.exit(options(op))
     m <- capture_messages(driver_minaj())
@@ -104,7 +103,7 @@ test_that("background writers are used only when the tree's writer is gcamdata's
 })
 
 test_that("variants_minaj writes one file per variant, from a list or a table", {
-  skip_if_no_java(); open_mini(); ran("mini.xml")
+  open_mini(); ran("mini.xml")
   v <- suppressMessages(variants_minaj("mini.xml", list(same = list("mini/A100.base" = 1), high = list("mini/A200.coef" = function(d) { d$coefficient <- d$coefficient * 2; d }))))
   expect_identical(basename(v$file), c("mini_same.xml", "mini_high.xml"))
   expect_identical(v$identical_to_base, c(TRUE, FALSE))

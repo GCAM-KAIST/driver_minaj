@@ -1,0 +1,9 @@
+INPUT_TABLE
+Variable ID
+T_GP
+
+region, sector, tech, gptech
+USA, s1, t1, g1
+USA, s1, t2, g2
+EU, s1, t1, g3
+

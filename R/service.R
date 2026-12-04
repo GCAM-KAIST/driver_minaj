@@ -56,7 +56,7 @@ persistent_minaj <- function(tree, port = NULL, store = nm_opt("store", file.pat
       tool("make", paste("Build GCAM input XML files from gcamdata, or gcamdata tables or chunks, reusing every stored result that is still current.",
                          "XML files go to the XML folder (status shows it; default input/gcamdata/xml_minaj/), with an active sandbox as",
                          "<stem>_override.xml. Reports what was converted, copied or unchanged, what ran, and which other XML files the same edit",
-                         "put out of date. Refuses to run chunks or the Java XML writer when free memory is under option minaj.ram_floor_gb (default 4 GB)."),
+                         "put out of date. Refuses to run chunks or the XML writer when free memory is under option minaj.ram_floor_gb (default 4 GB)."),
            obj(targets = targets, confirm = list(type = "boolean", description = "Set true to run when the estimate exceeds option minaj.server_ask_secs (default 300 s)")), "targets"),
       tool("plan", "What make would run in gcamdata for these targets, and why, without running anything.", obj(targets = targets), "targets"),
       tool("get", paste("Columns, value ranges and first rows of a gcamdata table, from the store or computed (runs the chunks it needs;",

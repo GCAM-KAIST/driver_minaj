@@ -1,0 +1,9 @@
+INPUT_TABLE
+Variable ID
+T_TWOATTR
+
+region, sector, year, vintage, value
+USA, s, 2005, 1990, 1
+USA, s, 2005, 1990, 2
+USA, s, 2010, 1990, 3
+

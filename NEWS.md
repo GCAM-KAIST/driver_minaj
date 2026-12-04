@@ -1,3 +1,16 @@
+# minaj (development version)
+
+- **XML files without Java; Java is optional.** minaj now writes XML files with its own C++ port of gcamdata's
+  Java converter (`CSVToXML.jar`, ModelInterface's `csvconv`): option `minaj.xml_writer`, default `"native"`. Java is
+  needed only for `minaj.xml_writer = "java"` or `"both"`, and for a gcamdata tree whose XML writer differs from
+  gcamdata's own, which is always written with Java; `open_minaj()` no longer warns when Java is missing otherwise,
+  and option `gcamdata.use_java` matters only for the Java writer. The native writer reads the same text file and writes
+  the same bytes: on all 221 XML files of a GCAM 9.1 build its files were identical to Java's, in 30 s in all against
+  4.1 min for Java. A full `driver_minaj()` build, where background writers already run Java alongside the chunks,
+  took 8.0 min instead of 8.9 min. Its memory peak is about 3 times the size of the XML file (2.0 GB for the largest, 0.69 GB, file).
+  `"both"` keeps Java's file and compares the native writer's with it, one row per file in `native_xml_check.csv`.
+- minaj now has compiled code: installing it needs a C++17 compiler (Rtools on Windows).
+
 # minaj 0.2.0
 
 minaj 0.2.0 adds a session that AI assistants and scripts can call, add-on XML files that hold only what an override

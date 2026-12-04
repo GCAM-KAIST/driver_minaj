@@ -120,7 +120,7 @@ env_key <- function() {
 forget_code <- function(names = NULL) {
   if (is.null(names)) { .nm$fn_hash <- list(); .nm$deps <- list() }
   else { .nm$fn_hash[intersect(names, names(.nm$fn_hash))] <- NULL; .nm$deps[intersect(names, names(.nm$deps))] <- NULL }
-  .nm$key_memo <- list(); .nm$reach_memo <- list(); .nm$writer_key <- NULL; .nm$ns_names <- NULL
+  .nm$key_memo <- list(); .nm$reach_memo <- list(); .nm$writer_key <- NULL; .nm$writer_std <- NULL; .nm$ns_names <- NULL
 }
 
 # ---- hot reload -------------------------------------------------------------------------------------

@@ -1,0 +1,9 @@
+INPUT_TABLE
+Variable ID
+T_ESC
+
+region, sector, note
+USA, a&b, x<y>z"q
+USA, tab, it's
+EU, e, &amp;
+
