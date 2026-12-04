@@ -8,12 +8,13 @@ Description: Runs 'gcamdata' chunks and writes single GCAM input XML files, or
     chunk code, the helper functions and constant values it uses, its inputs
     and the R environment, and is reused only when that fingerprint matches.
 License: ECL-2.0 | file LICENSE
-URL: https://github.com/GCAM-KAIST/driver_minaj
+URL: https://gcam-kaist.github.io/driver_minaj/, https://github.com/GCAM-KAIST/driver_minaj
 BugReports: https://github.com/GCAM-KAIST/driver_minaj/issues
 Encoding: UTF-8
 Depends: R (>= 4.1)
 Imports: callr, digest, httpuv, jsonlite, pkgload, ps, stats, tibble, tools, utils, xml2
-Suggests: drake, testthat (>= 3.0.0)
+Suggests: drake, knitr, rmarkdown, testthat (>= 3.0.0)
+VignetteBuilder: knitr
 Config/testthat/edition: 3
 SystemRequirements: C++17; Java (8 or later) only for option minaj.xml_writer
     = "java" or "both", or a gcamdata tree with its own XML writer; bash and

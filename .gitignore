@@ -9,3 +9,4 @@ tests/constants_timing/minaj_edited_md5.rds
 src/*.o
 src/*.so
 src/*.dll
+docs/

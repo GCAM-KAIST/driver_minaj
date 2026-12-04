@@ -10,6 +10,8 @@
   took 8.0 min instead of 8.9 min. Its memory peak is about 3 times the size of the XML file (2.0 GB for the largest, 0.69 GB, file).
   `"both"` keeps Java's file and compares the native writer's with it, one row per file in `native_xml_check.csv`.
 - minaj now has compiled code: installing it needs a C++17 compiler (Rtools on Windows).
+- The README is short; the full manual is the vignette, `vignette("minaj")`, also on the package website
+  (<https://gcam-kaist.github.io/driver_minaj/>), built by `.github/workflows/pkgdown.yaml`.
 
 # minaj 0.2.0
 
