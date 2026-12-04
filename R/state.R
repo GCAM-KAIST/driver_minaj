@@ -117,7 +117,10 @@ ensure_java <- function() {
                                 c("Eclipse Adoptium/*", "Java/*", "Microsoft/jdk*", "Zulu/*", "RedHat/java-*", "Amazon Corretto/*"), "bin")),
              Sys.glob("/Library/Java/JavaVirtualMachines/*/Contents/Home/bin"), Sys.glob("/usr/lib/jvm/*/bin"))
   cands <- cands[file.exists(file.path(cands, "java.exe")) | file.exists(file.path(cands, "java"))]
-  if (!length(cands)) { warning("minaj: java not found; XML files cannot be written"); return(invisible(FALSE)) }
+  if (!length(cands)) {                                                      # Java is optional: the native writer needs none
+    if (xml_writer() != "native") warning("minaj: java not found; option minaj.xml_writer = \"", xml_writer(), "\" needs Java to write XML files")
+    return(invisible(FALSE))
+  }
   Sys.setenv(PATH = paste(cands[1], Sys.getenv("PATH"), sep = .Platform$path.sep))
   invisible(TRUE)
 }

@@ -14,7 +14,7 @@ Requirements:
 - R 4.1 or later.
 - A GCAM source tree with `input/gcamdata` (https://github.com/JGCRI/gcam-core) and the R packages gcamdata
   itself needs, which include drake: `remotes::install_deps("path/to/gcam-core/input/gcamdata")`.
-- Java 8 or later to write XML files with the default writer: `java` on `PATH`, else the folder in option `minaj.java_bin`, `JAVA_HOME`, or a JDK in the usual install folders. With option `minaj.xml_writer = "native"`, Java is not needed (see below).
+- Java is optional. minaj writes XML files with its own C++ writer (option `minaj.xml_writer`, default `"native"`). Java 8 or later is needed only for `minaj.xml_writer = "java"` or `"both"`, and for a gcamdata tree whose XML writer differs from gcamdata's own: `java` on `PATH`, else the folder in option `minaj.java_bin`, `JAVA_HOME`, or a JDK in the usual install folders.
 - A C++17 compiler to install minaj, which has compiled code: on Windows, [Rtools](https://cran.r-project.org/bin/windows/Rtools/) for your R version.
 
 ```r
@@ -107,7 +107,7 @@ Rscript -e "minaj::persistent_minaj('path/to/gcam-core')"    # in its own termin
 It reads the port and token from `<store>/server/current.json`, written by the worker started last on that store; for
 another worker, set `PM_INFO` to its `<store>/server/<tree>_<id>.json`.
 
-In both modes, `make`, `get`, `variants` and `addon` do not run chunks, and `make`, `variants` and `addon` do not run the Java
+In both modes, `make`, `get`, `variants` and `addon` do not run chunks, and `make`, `variants` and `addon` do not run the
 XML writer, while free memory is below option `minaj.ram_floor_gb`,
 and `make` and `addon` need `confirm` when their estimate exceeds option `minaj.server_ask_secs`.
 
@@ -222,10 +222,10 @@ Set with `options()` before `open_minaj()`, which reads `minaj.store`, `minaj.de
 | `minaj.file_deps` | none | Named list: function or chunk name to the files it reads, relative to the gcamdata folder |
 | `minaj.check_outputs` | `TRUE` | Run gcamdata's output check after each chunk |
 | `minaj.report_siblings` | `TRUE` | `make_minaj` lists the other XML files an edit changed |
-| `minaj.xml_writer` | `"java"` | The program that turns gcamdata's tables into an XML file: `"java"`, gcamdata's `CSVToXML.jar`; `"native"`, minaj's C++ port of that converter (`src/native_xml.cpp`), which writes the same bytes, about 8 times faster and without Java; `"both"`, Java's file is kept and the native writer's is compared with it, one row per file in `native_xml_check.csv` in the tree's folder in the store. A tree whose XML writer differs from gcamdata's own is always written with Java |
+| `minaj.xml_writer` | `"native"` | The program that turns gcamdata's tables into an XML file: `"native"`, minaj's C++ port of gcamdata's Java converter (`src/native_xml.cpp`), which writes the same bytes, about 8 times faster and without Java; `"java"`, gcamdata's `CSVToXML.jar`; `"both"`, Java's file is kept and the native writer's is compared with it, one row per file in `native_xml_check.csv` in the tree's folder in the store. A tree whose XML writer differs from gcamdata's own is always written with Java |
 | `minaj.java_bin` | none | Folder holding `java` (`java.exe` on Windows), used when `java` is not on `PATH` |
 | `minaj.server_ask_secs` | `300` | persistent_minaj: `make` or `addon` estimated to take longer needs `confirm` |
-| `minaj.ram_floor_gb` | `4` | persistent_minaj (`make`, `get`, `variants`) and `addon_minaj` do not run chunks while free memory is below this (GB); no function runs the Java XML writer below it, and `addon_minaj` compares files only above it plus about 16 times the larger file size |
+| `minaj.ram_floor_gb` | `4` | persistent_minaj (`make`, `get`, `variants`) and `addon_minaj` do not run chunks while free memory is below this (GB); no function runs the XML writer below it, and `addon_minaj` compares files only above it plus about 16 times the larger file size |
 | `minaj.addon_guard` | `TRUE` | `addon_minaj` adds `nocreate="1"` to the wrappers below `<world>` (not inside stub-technologies or location-info), so that, loaded without its base file, they create nothing |
 | `minaj.addon_max_ratio` | `0.5` | `addon_minaj` writes no add-on larger than this times `<stem>_override.xml` (`Inf`: always write) |
 | `minaj.addon_parse_cap_mb` | `100` | `addon_minaj` reads a file not laid out as gcamdata writes it, or one block of a file, only up to this size (MB) |

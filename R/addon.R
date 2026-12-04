@@ -653,14 +653,14 @@ addon_minaj <- function(xml, override, config = NULL, dest = NULL, ask = interac
   low <- function(m, need = 0) if ((free <- ps::ps_system_memory()$avail / 2^30) < floor + need)
     stop(left(sprintf("addon_minaj: %sonly %.1f GB of memory is free, under the floor of %g GB (option minaj.ram_floor_gb)%s; try again later", m, free, floor,
                       if (need > 0) sprintf(" plus about %.1f GB for comparing files of this size", need) else "")), call. = FALSE)
-  conv <- function(h, f) {                                                   # TRUE when write_xml would run the Java converter for f
+  conv <- function(h, f) {                                                   # TRUE when write_xml would convert f (not copy it)
     xk <- h64(list("xml", h, writer_key())); r <- rec_get("xml", xk)
     is.null(r) || !any(vapply(c(f, xml_store_path(xk), r$source_file), function(z) file.exists(z) && identical(file_md5(z), r$md5), NA))
   }
   if (length(ch)) low(sprintf("%d chunk(s) to run, but ", length(ch)))
   noval <- function(ctx) { ctx$val <- list(); ctx$val_mb <- setNames(numeric(0), character(0)) }   # cached tables are not needed once the hash is known
   ctx_b <- new_ctx(); h_b <- value_hash(xml, ctx_b); noval(ctx_b)
-  if (conv(h_b, file.path(base_dir, xml))) low(paste0(xml, " is to be converted to XML (Java), but "))
+  if (conv(h_b, file.path(base_dir, xml))) low(paste0(xml, " is to be converted to XML, but "))
   b_file <- make_one(xml, ctx_b, base_dir)$file; b_md5 <- file_md5(b_file)
   rec_b <- rec_get("xml", h64(list("xml", h_b, writer_key())))
   rel <- FALSE
@@ -681,7 +681,7 @@ addon_minaj <- function(xml, override, config = NULL, dest = NULL, ask = interac
   }
   ctx_o <- new_ctx(override); h_o <- value_hash(xml, ctx_o); noval(ctx_o)
   same <- identical(h_b, h_o) && !is.null(rec_b) && identical(b_md5, rec_b$md5)
-  if (!same && conv(h_o, file.path(base_dir, paste0(stem, "_override.xml")))) low(paste0(stem, "_override.xml is to be converted to XML (Java), but "))
+  if (!same && conv(h_o, file.path(base_dir, paste0(stem, "_override.xml")))) low(paste0(stem, "_override.xml is to be converted to XML, but "))
   o_file <- if (same) b_file else make_one(xml, ctx_o, base_dir, override = TRUE)$file
   key <- h64(list("addon", b_md5, h_o, writer_key(), file_md5(rf), isTRUE(nm_opt("addon_guard", TRUE)), isTRUE(nm_opt("addon_neg0", TRUE)), names(override),
                   h64s(paste(fn_text(addon_write), fn_text(addon_sim), fn_text(xml_tokens), fn_text(config_components), fn_text(prefix_scan)))))

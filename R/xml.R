@@ -1,13 +1,13 @@
 # Writing XML files. A written file is recorded under (XML object hash + writer key); a request for an
 # unchanged XML costs a checksum, or a file copy from the store, instead of a conversion.
 #
-# Option minaj.xml_writer picks the program that turns gcamdata's text file into XML: "java" (gcamdata's CSVToXML.jar,
-# the default), "native" (src/native_xml.cpp, a C++ port of the jar's converter that writes the same bytes, without
-# Java), or "both" (Java writes the file; the native writer converts the same text file and its result is compared,
-# and the outcome is logged to native_xml_check.csv in the state folder). The native writer is used only when the
-# tree's XML writer is gcamdata's own (xml_writer_std); otherwise files are written with Java.
+# Option minaj.xml_writer picks the program that turns gcamdata's text file into XML: "native" (the default;
+# src/native_xml.cpp, a C++ port of the jar's converter that writes the same bytes, without Java), "java" (gcamdata's
+# CSVToXML.jar), or "both" (Java writes the file; the native writer converts the same text file and its result is
+# compared, and the outcome is logged to native_xml_check.csv in the state folder). Java is needed only for "java" and
+# "both", and for a tree whose XML writer is not gcamdata's own (xml_writer_std), which is always written with Java.
 xml_writer <- function() {
-  w <- nm_opt("xml_writer", "java")
+  w <- nm_opt("xml_writer", "native")
   if (!is.character(w) || length(w) != 1L || !w %in% c("java", "native", "both"))
     stop('option minaj.xml_writer must be "java", "native" or "both"', call. = FALSE)
   w
@@ -64,8 +64,11 @@ write_xml <- function(name, obj_h, file, after = NULL) {
     }
   }
   w <- xml_writer_used()
-  if (w != "native" && !nzchar(Sys.which("java"))) stop("java not found (PATH, option minaj.java_bin, JAVA_HOME, usual install folders); set one and run open_minaj() again; cannot write ", name)
-  if (!isTRUE(getOption("gcamdata.use_java"))) stop("option gcamdata.use_java is not TRUE; XML conversion would be skipped")
+  if (w != "native" && !nzchar(Sys.which("java")))
+    stop("java not found (PATH, option minaj.java_bin, JAVA_HOME, usual install folders); it is needed for ", name, " because ",
+         if (xml_writer() == "native") "this tree's XML writer differs from gcamdata's own" else paste0("option minaj.xml_writer is \"", w, "\""),
+         "; install Java and run open_minaj() again", call. = FALSE)
+  if (w != "native" && !isTRUE(getOption("gcamdata.use_java"))) stop("option gcamdata.use_java is not TRUE; XML conversion would be skipped")
   out <- xml_store_path(key); dir.create(dirname(out), recursive = TRUE, showWarnings = FALSE)
   tmp <- paste0(out, ".part.xml"); unlink(tmp)
   t0 <- Sys.time()

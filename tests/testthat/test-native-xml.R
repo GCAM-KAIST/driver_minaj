@@ -23,16 +23,31 @@ test_that("a missing input file is an error line and an empty file, as with Java
   expect_identical(file.size(out), 0)
 })
 
-test_that("option minaj.xml_writer takes java, native or both", {
-  op <- options(minaj.xml_writer = "fast"); on.exit(options(op))
+test_that("option minaj.xml_writer takes java, native or both, and is native when unset", {
+  op <- options(minaj.xml_writer = NULL); on.exit(options(op))
+  expect_identical(minaj:::xml_writer(), "native")
+  options(minaj.xml_writer = "fast")
   expect_error(minaj:::xml_writer(), "must be \"java\", \"native\" or \"both\"")
+})
+
+test_that("without Java, XML files are written natively, and the Java writers stop with the reason", {
+  skip_if(nzchar(Sys.which("java")), "Java is installed (this test runs where it is not)")
+  op <- options(minaj.xml_writer = NULL, gcamdata.use_java = FALSE); on.exit(options(op))
+  open_mini()
+  r <- suppressMessages(make_minaj("mini.xml"))
+  expect_identical(r$status, "converted")
+  expect_true(any(grepl("<coefficient>0.38</coefficient>", readLines(r$file), fixed = TRUE)))
+  options(minaj.xml_writer = "both")
+  e <- tryCatch(suppressMessages(make_minaj("other.xml"))$status, error = conditionMessage)   # an error or a FAILED status
+  expect_match(paste(e, collapse = " "), "java not found .* option minaj.xml_writer is \"both\"")
 })
 
 test_that("make_minaj writes the same file with the native writer, and \"both\" logs the comparison", {
   skip_if_no_java(); open_mini()
+  op <- options(minaj.xml_writer = "java"); on.exit(options(op))
   j <- suppressMessages(make_minaj("mini.xml"))
   md5 <- unname(tools::md5sum(j$file)); unlink(j$file)
-  op <- options(minaj.xml_writer = "native"); on.exit(options(op))
+  options(minaj.xml_writer = "native")
   minaj:::forget_code()                                                     # not from the store: convert again
   n <- suppressMessages(make_minaj("other.xml"))
   expect_identical(n$status, "converted")
