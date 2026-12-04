@@ -1,5 +1,5 @@
 # The native XML writer (src/native_xml.cpp) against what CSVToXML.jar wrote for the cases in native_xml/
-# (make_cases.py there tells how they were made), and in place of Java in make_minaj().
+# (make_cases.R there writes the inputs and tells how the expected files were made), and in place of Java in make_minaj().
 
 test_that("the native writer writes the jar's files and prints its lines on made-up cases", {
   d <- test_path("native_xml")
