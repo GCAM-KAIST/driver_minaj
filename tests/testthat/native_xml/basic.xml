@@ -1,0 +1,1330 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="USA">
+            <sector name="s000">
+                <period year="1975">
+                    <value>0</value>
+                </period>
+                <period year="1990">
+                    <value>0.5</value>
+                </period>
+                <period year="2005">
+                    <value>1</value>
+                </period>
+            </sector>
+            <sector name="s001">
+                <period year="1975">
+                    <value>1.5</value>
+                </period>
+                <period year="1990">
+                    <value>999</value>
+                </period>
+                <period year="2005">
+                    <value>2.5</value>
+                </period>
+            </sector>
+            <sector name="s002">
+                <period year="1975">
+                    <value>3</value>
+                </period>
+                <period year="1990">
+                    <value>3.5</value>
+                </period>
+                <period year="2005">
+                    <value>4</value>
+                </period>
+            </sector>
+            <sector name="s003">
+                <period year="1975">
+                    <value>4.5</value>
+                </period>
+                <period year="1990">
+                    <value>5</value>
+                </period>
+                <period year="2005">
+                    <value>5.5</value>
+                </period>
+            </sector>
+            <sector name="s004">
+                <period year="1975">
+                    <value>6</value>
+                </period>
+                <period year="1990">
+                    <value>6.5</value>
+                </period>
+                <period year="2005">
+                    <value>7</value>
+                </period>
+            </sector>
+            <sector name="s005">
+                <period year="1975">
+                    <value>7.5</value>
+                </period>
+                <period year="1990">
+                    <value>8</value>
+                </period>
+                <period year="2005">
+                    <value>8.5</value>
+                </period>
+            </sector>
+            <sector name="s006">
+                <period year="1975">
+                    <value>9</value>
+                </period>
+                <period year="1990">
+                    <value>9.5</value>
+                </period>
+                <period year="2005">
+                    <value>10</value>
+                </period>
+            </sector>
+            <sector name="s007">
+                <period year="1975">
+                    <value>10.5</value>
+                </period>
+                <period year="1990">
+                    <value>11</value>
+                </period>
+                <period year="2005">
+                    <value>11.5</value>
+                </period>
+            </sector>
+            <sector name="s008">
+                <period year="1975">
+                    <value>12</value>
+                </period>
+                <period year="1990">
+                    <value>12.5</value>
+                </period>
+                <period year="2005">
+                    <value>13</value>
+                </period>
+            </sector>
+            <sector name="s009">
+                <period year="1975">
+                    <value>13.5</value>
+                </period>
+                <period year="1990">
+                    <value>14</value>
+                </period>
+                <period year="2005">
+                    <value>14.5</value>
+                </period>
+            </sector>
+            <sector name="s010">
+                <period year="1975">
+                    <value>15</value>
+                </period>
+                <period year="1990">
+                    <value>15.5</value>
+                </period>
+                <period year="2005">
+                    <value>16</value>
+                </period>
+            </sector>
+            <sector name="s011">
+                <period year="1975">
+                    <value>16.5</value>
+                </period>
+                <period year="1990">
+                    <value>17</value>
+                </period>
+                <period year="2005">
+                    <value>17.5</value>
+                </period>
+            </sector>
+            <sector name="s012">
+                <period year="1975">
+                    <value>18</value>
+                </period>
+                <period year="1990">
+                    <value>18.5</value>
+                </period>
+                <period year="2005">
+                    <value>19</value>
+                </period>
+            </sector>
+            <sector name="s013">
+                <period year="1975">
+                    <value>19.5</value>
+                </period>
+                <period year="1990">
+                    <value>20</value>
+                </period>
+                <period year="2005">
+                    <value>20.5</value>
+                </period>
+            </sector>
+            <sector name="s014">
+                <period year="1975">
+                    <value>21</value>
+                </period>
+                <period year="1990">
+                    <value>21.5</value>
+                </period>
+                <period year="2005">
+                    <value>22</value>
+                </period>
+            </sector>
+            <sector name="s015">
+                <period year="1975">
+                    <value>22.5</value>
+                </period>
+                <period year="1990">
+                    <value>23</value>
+                </period>
+                <period year="2005">
+                    <value>23.5</value>
+                </period>
+            </sector>
+            <sector name="s016">
+                <period year="1975">
+                    <value>24</value>
+                </period>
+                <period year="1990">
+                    <value>24.5</value>
+                </period>
+                <period year="2005">
+                    <value>25</value>
+                </period>
+            </sector>
+            <sector name="s017">
+                <period year="1975">
+                    <value>25.5</value>
+                </period>
+                <period year="1990">
+                    <value>26</value>
+                </period>
+                <period year="2005">
+                    <value>26.5</value>
+                </period>
+            </sector>
+            <sector name="s018">
+                <period year="1975">
+                    <value>27</value>
+                </period>
+                <period year="1990">
+                    <value>27.5</value>
+                </period>
+                <period year="2005">
+                    <value>28</value>
+                </period>
+            </sector>
+            <sector name="s019">
+                <period year="1975">
+                    <value>28.5</value>
+                </period>
+                <period year="1990">
+                    <value>29</value>
+                </period>
+                <period year="2005">
+                    <value>29.5</value>
+                </period>
+            </sector>
+            <sector name="s020">
+                <period year="1975">
+                    <value>30</value>
+                </period>
+                <period year="1990">
+                    <value>30.5</value>
+                </period>
+                <period year="2005">
+                    <value>31</value>
+                </period>
+            </sector>
+            <sector name="s021">
+                <period year="1975">
+                    <value>31.5</value>
+                </period>
+                <period year="1990">
+                    <value>32</value>
+                </period>
+                <period year="2005">
+                    <value>32.5</value>
+                </period>
+            </sector>
+            <sector name="s022">
+                <period year="1975">
+                    <value>33</value>
+                </period>
+                <period year="1990">
+                    <value>33.5</value>
+                </period>
+                <period year="2005">
+                    <value>34</value>
+                </period>
+            </sector>
+            <sector name="s023">
+                <period year="1975">
+                    <value>34.5</value>
+                </period>
+                <period year="1990">
+                    <value>35</value>
+                </period>
+                <period year="2005">
+                    <value>35.5</value>
+                </period>
+            </sector>
+            <sector name="s024">
+                <period year="1975">
+                    <value>36</value>
+                </period>
+                <period year="1990">
+                    <value>36.5</value>
+                </period>
+                <period year="2005">
+                    <value>37</value>
+                </period>
+            </sector>
+            <sector name="s025">
+                <period year="1975">
+                    <value>37.5</value>
+                </period>
+                <period year="1990">
+                    <value>38</value>
+                </period>
+                <period year="2005">
+                    <value>38.5</value>
+                </period>
+            </sector>
+            <sector name="s026">
+                <period year="1975">
+                    <value>39</value>
+                </period>
+                <period year="1990">
+                    <value>39.5</value>
+                </period>
+                <period year="2005">
+                    <value>40</value>
+                </period>
+            </sector>
+            <sector name="s027">
+                <period year="1975">
+                    <value>40.5</value>
+                </period>
+                <period year="1990">
+                    <value>41</value>
+                </period>
+                <period year="2005">
+                    <value>41.5</value>
+                </period>
+            </sector>
+            <sector name="s028">
+                <period year="1975">
+                    <value>42</value>
+                </period>
+                <period year="1990">
+                    <value>42.5</value>
+                </period>
+                <period year="2005">
+                    <value>43</value>
+                </period>
+            </sector>
+            <sector name="s029">
+                <period year="1975">
+                    <value>43.5</value>
+                </period>
+                <period year="1990">
+                    <value>44</value>
+                </period>
+                <period year="2005">
+                    <value>44.5</value>
+                </period>
+            </sector>
+            <sector name="s030">
+                <period year="1975">
+                    <value>45</value>
+                </period>
+                <period year="1990">
+                    <value>45.5</value>
+                </period>
+                <period year="2005">
+                    <value>46</value>
+                </period>
+            </sector>
+            <sector name="s031">
+                <period year="1975">
+                    <value>46.5</value>
+                </period>
+                <period year="1990">
+                    <value>47</value>
+                </period>
+                <period year="2005">
+                    <value>47.5</value>
+                </period>
+            </sector>
+            <sector name="s032">
+                <period year="1975">
+                    <value>48</value>
+                </period>
+                <period year="1990">
+                    <value>48.5</value>
+                </period>
+                <period year="2005">
+                    <value>49</value>
+                </period>
+            </sector>
+            <sector name="s033">
+                <period year="1975">
+                    <value>49.5</value>
+                </period>
+                <period year="1990">
+                    <value>50</value>
+                </period>
+                <period year="2005">
+                    <value>50.5</value>
+                </period>
+            </sector>
+            <sector name="s034">
+                <period year="1975">
+                    <value>51</value>
+                </period>
+                <period year="1990">
+                    <value>51.5</value>
+                </period>
+                <period year="2005">
+                    <value>52</value>
+                </period>
+            </sector>
+            <sector name="s035">
+                <period year="1975">
+                    <value>52.5</value>
+                </period>
+                <period year="1990">
+                    <value>53</value>
+                </period>
+                <period year="2005">
+                    <value>53.5</value>
+                </period>
+            </sector>
+            <sector name="s036">
+                <period year="1975">
+                    <value>54</value>
+                </period>
+                <period year="1990">
+                    <value>54.5</value>
+                </period>
+                <period year="2005">
+                    <value>55</value>
+                </period>
+            </sector>
+            <sector name="s037">
+                <period year="1975">
+                    <value>55.5</value>
+                </period>
+                <period year="1990">
+                    <value>56</value>
+                </period>
+                <period year="2005">
+                    <value>56.5</value>
+                </period>
+            </sector>
+            <sector name="s038">
+                <period year="1975">
+                    <value>57</value>
+                </period>
+                <period year="1990">
+                    <value>57.5</value>
+                </period>
+                <period year="2005">
+                    <value>58</value>
+                </period>
+            </sector>
+            <sector name="s039">
+                <period year="1975">
+                    <value>58.5</value>
+                </period>
+                <period year="1990">
+                    <value>59</value>
+                </period>
+                <period year="2005">
+                    <value>59.5</value>
+                </period>
+            </sector>
+        </region>
+        <region name="China">
+            <sector name="s000">
+                <period year="1975">
+                    <value>60</value>
+                </period>
+                <period year="1990">
+                    <value>60.5</value>
+                </period>
+                <period year="2005">
+                    <value>61</value>
+                </period>
+            </sector>
+            <sector name="s001">
+                <period year="1975">
+                    <value>61.5</value>
+                </period>
+                <period year="1990">
+                    <value>62</value>
+                </period>
+                <period year="2005">
+                    <value>62.5</value>
+                </period>
+            </sector>
+            <sector name="s002">
+                <period year="1975">
+                    <value>63</value>
+                </period>
+                <period year="1990">
+                    <value>63.5</value>
+                </period>
+                <period year="2005">
+                    <value>64</value>
+                </period>
+            </sector>
+            <sector name="s003">
+                <period year="1975">
+                    <value>64.5</value>
+                </period>
+                <period year="1990">
+                    <value>65</value>
+                </period>
+                <period year="2005">
+                    <value>65.5</value>
+                </period>
+            </sector>
+            <sector name="s004">
+                <period year="1975">
+                    <value>66</value>
+                </period>
+                <period year="1990">
+                    <value>66.5</value>
+                </period>
+                <period year="2005">
+                    <value>67</value>
+                </period>
+            </sector>
+            <sector name="s005">
+                <period year="1975">
+                    <value>67.5</value>
+                </period>
+                <period year="1990">
+                    <value>68</value>
+                </period>
+                <period year="2005">
+                    <value>68.5</value>
+                </period>
+            </sector>
+            <sector name="s006">
+                <period year="1975">
+                    <value>69</value>
+                </period>
+                <period year="1990">
+                    <value>69.5</value>
+                </period>
+                <period year="2005">
+                    <value>70</value>
+                </period>
+            </sector>
+            <sector name="s007">
+                <period year="1975">
+                    <value>70.5</value>
+                </period>
+                <period year="1990">
+                    <value>71</value>
+                </period>
+                <period year="2005">
+                    <value>71.5</value>
+                </period>
+            </sector>
+            <sector name="s008">
+                <period year="1975">
+                    <value>72</value>
+                </period>
+                <period year="1990">
+                    <value>72.5</value>
+                </period>
+                <period year="2005">
+                    <value>73</value>
+                </period>
+            </sector>
+            <sector name="s009">
+                <period year="1975">
+                    <value>73.5</value>
+                </period>
+                <period year="1990">
+                    <value>74</value>
+                </period>
+                <period year="2005">
+                    <value>74.5</value>
+                </period>
+            </sector>
+            <sector name="s010">
+                <period year="1975">
+                    <value>75</value>
+                </period>
+                <period year="1990">
+                    <value>75.5</value>
+                </period>
+                <period year="2005">
+                    <value>76</value>
+                </period>
+            </sector>
+            <sector name="s011">
+                <period year="1975">
+                    <value>76.5</value>
+                </period>
+                <period year="1990">
+                    <value>77</value>
+                </period>
+                <period year="2005">
+                    <value>77.5</value>
+                </period>
+            </sector>
+            <sector name="s012">
+                <period year="1975">
+                    <value>78</value>
+                </period>
+                <period year="1990">
+                    <value>78.5</value>
+                </period>
+                <period year="2005">
+                    <value>79</value>
+                </period>
+            </sector>
+            <sector name="s013">
+                <period year="1975">
+                    <value>79.5</value>
+                </period>
+                <period year="1990">
+                    <value>80</value>
+                </period>
+                <period year="2005">
+                    <value>80.5</value>
+                </period>
+            </sector>
+            <sector name="s014">
+                <period year="1975">
+                    <value>81</value>
+                </period>
+                <period year="1990">
+                    <value>81.5</value>
+                </period>
+                <period year="2005">
+                    <value>82</value>
+                </period>
+            </sector>
+            <sector name="s015">
+                <period year="1975">
+                    <value>82.5</value>
+                </period>
+                <period year="1990">
+                    <value>83</value>
+                </period>
+                <period year="2005">
+                    <value>83.5</value>
+                </period>
+            </sector>
+            <sector name="s016">
+                <period year="1975">
+                    <value>84</value>
+                </period>
+                <period year="1990">
+                    <value>84.5</value>
+                </period>
+                <period year="2005">
+                    <value>85</value>
+                </period>
+            </sector>
+            <sector name="s017">
+                <period year="1975">
+                    <value>85.5</value>
+                </period>
+                <period year="1990">
+                    <value>86</value>
+                </period>
+                <period year="2005">
+                    <value>86.5</value>
+                </period>
+            </sector>
+            <sector name="s018">
+                <period year="1975">
+                    <value>87</value>
+                </period>
+                <period year="1990">
+                    <value>87.5</value>
+                </period>
+                <period year="2005">
+                    <value>88</value>
+                </period>
+            </sector>
+            <sector name="s019">
+                <period year="1975">
+                    <value>88.5</value>
+                </period>
+                <period year="1990">
+                    <value>89</value>
+                </period>
+                <period year="2005">
+                    <value>89.5</value>
+                </period>
+            </sector>
+            <sector name="s020">
+                <period year="1975">
+                    <value>90</value>
+                </period>
+                <period year="1990">
+                    <value>90.5</value>
+                </period>
+                <period year="2005">
+                    <value>91</value>
+                </period>
+            </sector>
+            <sector name="s021">
+                <period year="1975">
+                    <value>91.5</value>
+                </period>
+                <period year="1990">
+                    <value>92</value>
+                </period>
+                <period year="2005">
+                    <value>92.5</value>
+                </period>
+            </sector>
+            <sector name="s022">
+                <period year="1975">
+                    <value>93</value>
+                </period>
+                <period year="1990">
+                    <value>93.5</value>
+                </period>
+                <period year="2005">
+                    <value>94</value>
+                </period>
+            </sector>
+            <sector name="s023">
+                <period year="1975">
+                    <value>94.5</value>
+                </period>
+                <period year="1990">
+                    <value>95</value>
+                </period>
+                <period year="2005">
+                    <value>95.5</value>
+                </period>
+            </sector>
+            <sector name="s024">
+                <period year="1975">
+                    <value>96</value>
+                </period>
+                <period year="1990">
+                    <value>96.5</value>
+                </period>
+                <period year="2005">
+                    <value>97</value>
+                </period>
+            </sector>
+            <sector name="s025">
+                <period year="1975">
+                    <value>97.5</value>
+                </period>
+                <period year="1990">
+                    <value>98</value>
+                </period>
+                <period year="2005">
+                    <value>98.5</value>
+                </period>
+            </sector>
+            <sector name="s026">
+                <period year="1975">
+                    <value>99</value>
+                </period>
+                <period year="1990">
+                    <value>99.5</value>
+                </period>
+                <period year="2005">
+                    <value>100</value>
+                </period>
+            </sector>
+            <sector name="s027">
+                <period year="1975">
+                    <value>100.5</value>
+                </period>
+                <period year="1990">
+                    <value>101</value>
+                </period>
+                <period year="2005">
+                    <value>101.5</value>
+                </period>
+            </sector>
+            <sector name="s028">
+                <period year="1975">
+                    <value>102</value>
+                </period>
+                <period year="1990">
+                    <value>102.5</value>
+                </period>
+                <period year="2005">
+                    <value>103</value>
+                </period>
+            </sector>
+            <sector name="s029">
+                <period year="1975">
+                    <value>103.5</value>
+                </period>
+                <period year="1990">
+                    <value>104</value>
+                </period>
+                <period year="2005">
+                    <value>104.5</value>
+                </period>
+            </sector>
+            <sector name="s030">
+                <period year="1975">
+                    <value>105</value>
+                </period>
+                <period year="1990">
+                    <value>105.5</value>
+                </period>
+                <period year="2005">
+                    <value>106</value>
+                </period>
+            </sector>
+            <sector name="s031">
+                <period year="1975">
+                    <value>106.5</value>
+                </period>
+                <period year="1990">
+                    <value>107</value>
+                </period>
+                <period year="2005">
+                    <value>107.5</value>
+                </period>
+            </sector>
+            <sector name="s032">
+                <period year="1975">
+                    <value>108</value>
+                </period>
+                <period year="1990">
+                    <value>108.5</value>
+                </period>
+                <period year="2005">
+                    <value>109</value>
+                </period>
+            </sector>
+            <sector name="s033">
+                <period year="1975">
+                    <value>109.5</value>
+                </period>
+                <period year="1990">
+                    <value>110</value>
+                </period>
+                <period year="2005">
+                    <value>110.5</value>
+                </period>
+            </sector>
+            <sector name="s034">
+                <period year="1975">
+                    <value>111</value>
+                </period>
+                <period year="1990">
+                    <value>111.5</value>
+                </period>
+                <period year="2005">
+                    <value>112</value>
+                </period>
+            </sector>
+            <sector name="s035">
+                <period year="1975">
+                    <value>112.5</value>
+                </period>
+                <period year="1990">
+                    <value>113</value>
+                </period>
+                <period year="2005">
+                    <value>113.5</value>
+                </period>
+            </sector>
+            <sector name="s036">
+                <period year="1975">
+                    <value>114</value>
+                </period>
+                <period year="1990">
+                    <value>114.5</value>
+                </period>
+                <period year="2005">
+                    <value>115</value>
+                </period>
+            </sector>
+            <sector name="s037">
+                <period year="1975">
+                    <value>115.5</value>
+                </period>
+                <period year="1990">
+                    <value>116</value>
+                </period>
+                <period year="2005">
+                    <value>116.5</value>
+                </period>
+            </sector>
+            <sector name="s038">
+                <period year="1975">
+                    <value>117</value>
+                </period>
+                <period year="1990">
+                    <value>117.5</value>
+                </period>
+                <period year="2005">
+                    <value>118</value>
+                </period>
+            </sector>
+            <sector name="s039">
+                <period year="1975">
+                    <value>118.5</value>
+                </period>
+                <period year="1990">
+                    <value>119</value>
+                </period>
+                <period year="2005">
+                    <value>119.5</value>
+                </period>
+            </sector>
+        </region>
+        <region name="EU">
+            <sector name="s000">
+                <period year="1975">
+                    <value>120</value>
+                </period>
+                <period year="1990">
+                    <value>120.5</value>
+                </period>
+                <period year="2005">
+                    <value>121</value>
+                </period>
+            </sector>
+            <sector name="s001">
+                <period year="1975">
+                    <value>121.5</value>
+                </period>
+                <period year="1990">
+                    <value>122</value>
+                </period>
+                <period year="2005">
+                    <value>122.5</value>
+                </period>
+            </sector>
+            <sector name="s002">
+                <period year="1975">
+                    <value>123</value>
+                </period>
+                <period year="1990">
+                    <value>123.5</value>
+                </period>
+                <period year="2005">
+                    <value>124</value>
+                </period>
+            </sector>
+            <sector name="s003">
+                <period year="1975">
+                    <value>124.5</value>
+                </period>
+                <period year="1990">
+                    <value>125</value>
+                </period>
+                <period year="2005">
+                    <value>125.5</value>
+                </period>
+            </sector>
+            <sector name="s004">
+                <period year="1975">
+                    <value>126</value>
+                </period>
+                <period year="1990">
+                    <value>126.5</value>
+                </period>
+                <period year="2005">
+                    <value>127</value>
+                </period>
+            </sector>
+            <sector name="s005">
+                <period year="1975">
+                    <value>127.5</value>
+                </period>
+                <period year="1990">
+                    <value>128</value>
+                </period>
+                <period year="2005">
+                    <value>128.5</value>
+                </period>
+            </sector>
+            <sector name="s006">
+                <period year="1975">
+                    <value>129</value>
+                </period>
+                <period year="1990">
+                    <value>129.5</value>
+                </period>
+                <period year="2005">
+                    <value>130</value>
+                </period>
+            </sector>
+            <sector name="s007">
+                <period year="1975">
+                    <value>130.5</value>
+                </period>
+                <period year="1990">
+                    <value>131</value>
+                </period>
+                <period year="2005">
+                    <value>131.5</value>
+                </period>
+            </sector>
+            <sector name="s008">
+                <period year="1975">
+                    <value>132</value>
+                </period>
+                <period year="1990">
+                    <value>132.5</value>
+                </period>
+                <period year="2005">
+                    <value>133</value>
+                </period>
+            </sector>
+            <sector name="s009">
+                <period year="1975">
+                    <value>133.5</value>
+                </period>
+                <period year="1990">
+                    <value>134</value>
+                </period>
+                <period year="2005">
+                    <value>134.5</value>
+                </period>
+            </sector>
+            <sector name="s010">
+                <period year="1975">
+                    <value>135</value>
+                </period>
+                <period year="1990">
+                    <value>135.5</value>
+                </period>
+                <period year="2005">
+                    <value>136</value>
+                </period>
+            </sector>
+            <sector name="s011">
+                <period year="1975">
+                    <value>136.5</value>
+                </period>
+                <period year="1990">
+                    <value>137</value>
+                </period>
+                <period year="2005">
+                    <value>137.5</value>
+                </period>
+            </sector>
+            <sector name="s012">
+                <period year="1975">
+                    <value>138</value>
+                </period>
+                <period year="1990">
+                    <value>138.5</value>
+                </period>
+                <period year="2005">
+                    <value>139</value>
+                </period>
+            </sector>
+            <sector name="s013">
+                <period year="1975">
+                    <value>139.5</value>
+                </period>
+                <period year="1990">
+                    <value>140</value>
+                </period>
+                <period year="2005">
+                    <value>140.5</value>
+                </period>
+            </sector>
+            <sector name="s014">
+                <period year="1975">
+                    <value>141</value>
+                </period>
+                <period year="1990">
+                    <value>141.5</value>
+                </period>
+                <period year="2005">
+                    <value>142</value>
+                </period>
+            </sector>
+            <sector name="s015">
+                <period year="1975">
+                    <value>142.5</value>
+                </period>
+                <period year="1990">
+                    <value>143</value>
+                </period>
+                <period year="2005">
+                    <value>143.5</value>
+                </period>
+            </sector>
+            <sector name="s016">
+                <period year="1975">
+                    <value>144</value>
+                </period>
+                <period year="1990">
+                    <value>144.5</value>
+                </period>
+                <period year="2005">
+                    <value>145</value>
+                </period>
+            </sector>
+            <sector name="s017">
+                <period year="1975">
+                    <value>145.5</value>
+                </period>
+                <period year="1990">
+                    <value>146</value>
+                </period>
+                <period year="2005">
+                    <value>146.5</value>
+                </period>
+            </sector>
+            <sector name="s018">
+                <period year="1975">
+                    <value>147</value>
+                </period>
+                <period year="1990">
+                    <value>147.5</value>
+                </period>
+                <period year="2005">
+                    <value>148</value>
+                </period>
+            </sector>
+            <sector name="s019">
+                <period year="1975">
+                    <value>148.5</value>
+                </period>
+                <period year="1990">
+                    <value>149</value>
+                </period>
+                <period year="2005">
+                    <value>149.5</value>
+                </period>
+            </sector>
+            <sector name="s020">
+                <period year="1975">
+                    <value>150</value>
+                </period>
+                <period year="1990">
+                    <value>150.5</value>
+                </period>
+                <period year="2005">
+                    <value>151</value>
+                </period>
+            </sector>
+            <sector name="s021">
+                <period year="1975">
+                    <value>151.5</value>
+                </period>
+                <period year="1990">
+                    <value>152</value>
+                </period>
+                <period year="2005">
+                    <value>152.5</value>
+                </period>
+            </sector>
+            <sector name="s022">
+                <period year="1975">
+                    <value>153</value>
+                </period>
+                <period year="1990">
+                    <value>153.5</value>
+                </period>
+                <period year="2005">
+                    <value>154</value>
+                </period>
+            </sector>
+            <sector name="s023">
+                <period year="1975">
+                    <value>154.5</value>
+                </period>
+                <period year="1990">
+                    <value>155</value>
+                </period>
+                <period year="2005">
+                    <value>155.5</value>
+                </period>
+            </sector>
+            <sector name="s024">
+                <period year="1975">
+                    <value>156</value>
+                </period>
+                <period year="1990">
+                    <value>156.5</value>
+                </period>
+                <period year="2005">
+                    <value>157</value>
+                </period>
+            </sector>
+            <sector name="s025">
+                <period year="1975">
+                    <value>157.5</value>
+                </period>
+                <period year="1990">
+                    <value>158</value>
+                </period>
+                <period year="2005">
+                    <value>158.5</value>
+                </period>
+            </sector>
+            <sector name="s026">
+                <period year="1975">
+                    <value>159</value>
+                </period>
+                <period year="1990">
+                    <value>159.5</value>
+                </period>
+                <period year="2005">
+                    <value>160</value>
+                </period>
+            </sector>
+            <sector name="s027">
+                <period year="1975">
+                    <value>160.5</value>
+                </period>
+                <period year="1990">
+                    <value>161</value>
+                </period>
+                <period year="2005">
+                    <value>161.5</value>
+                </period>
+            </sector>
+            <sector name="s028">
+                <period year="1975">
+                    <value>162</value>
+                </period>
+                <period year="1990">
+                    <value>162.5</value>
+                </period>
+                <period year="2005">
+                    <value>163</value>
+                </period>
+            </sector>
+            <sector name="s029">
+                <period year="1975">
+                    <value>163.5</value>
+                </period>
+                <period year="1990">
+                    <value>164</value>
+                </period>
+                <period year="2005">
+                    <value>164.5</value>
+                </period>
+            </sector>
+            <sector name="s030">
+                <period year="1975">
+                    <value>165</value>
+                </period>
+                <period year="1990">
+                    <value>165.5</value>
+                </period>
+                <period year="2005">
+                    <value>166</value>
+                </period>
+            </sector>
+            <sector name="s031">
+                <period year="1975">
+                    <value>166.5</value>
+                </period>
+                <period year="1990">
+                    <value>167</value>
+                </period>
+                <period year="2005">
+                    <value>167.5</value>
+                </period>
+            </sector>
+            <sector name="s032">
+                <period year="1975">
+                    <value>168</value>
+                </period>
+                <period year="1990">
+                    <value>168.5</value>
+                </period>
+                <period year="2005">
+                    <value>169</value>
+                </period>
+            </sector>
+            <sector name="s033">
+                <period year="1975">
+                    <value>169.5</value>
+                </period>
+                <period year="1990">
+                    <value>170</value>
+                </period>
+                <period year="2005">
+                    <value>170.5</value>
+                </period>
+            </sector>
+            <sector name="s034">
+                <period year="1975">
+                    <value>171</value>
+                </period>
+                <period year="1990">
+                    <value>171.5</value>
+                </period>
+                <period year="2005">
+                    <value>172</value>
+                </period>
+            </sector>
+            <sector name="s035">
+                <period year="1975">
+                    <value>172.5</value>
+                </period>
+                <period year="1990">
+                    <value>173</value>
+                </period>
+                <period year="2005">
+                    <value>173.5</value>
+                </period>
+            </sector>
+            <sector name="s036">
+                <period year="1975">
+                    <value>174</value>
+                </period>
+                <period year="1990">
+                    <value>174.5</value>
+                </period>
+                <period year="2005">
+                    <value>175</value>
+                </period>
+            </sector>
+            <sector name="s037">
+                <period year="1975">
+                    <value>175.5</value>
+                </period>
+                <period year="1990">
+                    <value>176</value>
+                </period>
+                <period year="2005">
+                    <value>176.5</value>
+                </period>
+            </sector>
+            <sector name="s038">
+                <period year="1975">
+                    <value>177</value>
+                </period>
+                <period year="1990">
+                    <value>177.5</value>
+                </period>
+                <period year="2005">
+                    <value>178</value>
+                </period>
+            </sector>
+            <sector name="s039">
+                <period year="1975">
+                    <value>178.5</value>
+                </period>
+                <period year="1990">
+                    <value>179</value>
+                </period>
+                <period year="2005">
+                    <value>179.5</value>
+                </period>
+            </sector>
+        </region>
+    </world>
+</scenario>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="USA">
+            <sector name="s1" nocreate="1">
+                <tech delete="1" name="t1"/>
+                <tech delete="1" name="t2"/>
+            </sector>
+        </region>
+    </world>
+</scenario>

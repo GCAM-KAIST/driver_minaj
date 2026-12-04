@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="USA">
+            <supplysector name="elec">
+                <info name="a">
+                    <value>0.3</value>
+                </info>
+                <info name="b">
+                    <value>0.4</value>
+                </info>
+            </supplysector>
+        </region>
+        <region name="EU">
+            <supplysector name="elec">
+                <info name="a">
+                    <value>1</value>
+                </info>
+                <info name="b">
+                    <value>2</value>
+                </info>
+            </supplysector>
+        </region>
+    </world>
+</scenario>

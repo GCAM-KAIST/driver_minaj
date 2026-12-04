@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="USA">
+            <sector name="s000">
+                <period year="1975">
+                    <value>0</value>
+                </period>
+                <period year="1990">
+                    <value>0.5</value>
+                </period>
+                <period year="2005">
+                    <value>1</value>
+                </period>
+            </sector>
+            <sector name="s001">
+                <period year="1975">
+                    <value>1.5</value>
+                </period>
+                <period year="1990">
+                    <value>2</value>
+                </period>
+                <period year="2005">
+                    <value>2.5</value>
+                </period>
+            </sector>
+            <sector name="s002">
+                <period year="1975">
+                    <value>3</value>
+                </period>
+                <period year="1990">
+                    <value>3.5</value>
+                </period>
+                <period year="2005">
+                    <value>4</value>
+                </period>
+            </sector>
+            <sector name="s003">
+                <period year="1975">
+                    <value>4.5</value>
+                </period>
+                <period year="1990">
+                    <value>5</value>
+                </period>
+                <period year="2005">
+                    <value>5.5</value>
+                </period>
+            </sector>
+            <sector name="s004">
+                <period year="1975">
+                    <value>6</value>
+                </period>
+                <period year="1990">
+                    <value>6.5</value>
+                </period>
+                <period year="2005">
+                    <value>7</value>
+                </period>
+            </sector>
+            <sector name="s005">
+                <period year="1975">
+                    <value>7.5</value>
+                </period>
+                <period year="1990">
+                    <value>8</value>
+                </period>
+                <period year="2005">
+                    <value>8.5</value>
+                </period>
+            </sector>
+            <sector name="s006">
+                <period year="1975">
+                    <value>9</value>
+                </period>
+                <period year="1990">
+                    <value>9.5</value>
+                </period>
+                <period year="2005">
+                    <value>10</value>
+                </period>
+            </sector>
+            <sector name="s007">
+                <period year="1975">
+                    <value>10.5</value>
+                </period>
+                <period year="1990">
+                    <value>11</value>
+                </period>
+                <period year="2005">
+                    <value>11.5</value>
+                </period>
+            </sector>
+            <sector name="s008">
+                <period year="1975">
+                    <value>12</value>
+                </period>
+            </sector>
+        </region>
+    </world>
+</scenario>

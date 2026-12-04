@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="USA">
+            <sector name="a&amp;b">
+                <note>x&lt;y&gt;z"q</note>
+            </sector>
+            <sector name="tab">
+                <note>it's</note>
+            </sector>
+        </region>
+        <region name="EU">
+            <sector name="e">
+                <note>&amp;amp;</note>
+            </sector>
+        </region>
+    </world>
+</scenario>

@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="USA">
+            <supplysector name="s000">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s001">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s002">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s003">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s004">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s005">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s006">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s007">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s008">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s009">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s010">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s011">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s012">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s013">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s014">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s015">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s016">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s017">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s018">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s019">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s020">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s021">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s022">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s023">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s024">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s025">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s026">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s027">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s028">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s029">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s030">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s031">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s032">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s033">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s034">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s035">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s036">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s037">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s038">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <supplysector name="s039">
+                <period year="2005">
+                    <value>1</value>
+                </period>
+                <period year="2010">
+                    <value>2</value>
+                </period>
+            </supplysector>
+            <sector name="new">
+                <period year="2010">
+                    <value>3</value>
+                </period>
+            </sector>
+        </region>
+    </world>
+</scenario>

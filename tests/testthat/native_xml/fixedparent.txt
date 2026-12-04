@@ -1,0 +1,9 @@
+INPUT_TABLE
+Variable ID
+T_FIXEDPARENT
+
+region, sector, tech, value
+USA, s1, t1, 1
+USA, s2, t2, 2
+EU, s1, t1, 3
+

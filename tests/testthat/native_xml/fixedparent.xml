@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="USA">
+            <sector name="s1"/>
+            <sector name="s2"/>
+        </region>
+        <region name="EU">
+            <sector name="s1"/>
+        </region>
+    </world>
+</scenario>

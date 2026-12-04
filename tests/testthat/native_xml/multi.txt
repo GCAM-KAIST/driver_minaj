@@ -1,0 +1,9 @@
+INPUT_TABLE
+Variable ID
+T_MULTI
+
+region, supplysector, a, b
+USA, elec, 0.1, 0.2
+USA, elec, 0.3, 0.4
+EU, elec, 1, 2
+

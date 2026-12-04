@@ -1,0 +1,9 @@
+INPUT_TABLE
+Variable ID
+T_ROOTONLY
+
+scenario, world
+x, w1
+x, w2
+x, w1
+

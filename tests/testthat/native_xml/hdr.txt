@@ -1,0 +1,16 @@
+##, test header (first line is ignored)
+$NICK, world/+{name}region
+$SEC, region/+{name}sector
+T_BASIC, $NICK, $SEC, sector/+{year}period, period/+value, scenario, scenario/world
+T_ESC, $NICK, $SEC, sector/+note, scenario, scenario/world
+T_MULTI,$NICK,region/+{name}supplysector,{name=a}info/+value,{name=b}info/+value,@supplysector/info,scenario,scenario/world
+T_TWOATTR, $NICK, region/+{name}sector, sector/+{year}period, sector/+{vintage}period, period/+value, scenario, scenario/world
+T_FIXEDPARENT, $NICK, region/+{name}sector, {name=fixed}sector/+{name}tech, tech/+value, scenario, scenario/world
+T_GP, $NICK, region/+{name}sector, sector/+{name}tech, region/x/{name=gpsector}sector/+{name}gptech, scenario, scenario/world
+T_NEST, $NICK, region/+{name}sector, sector/+{name}subsector, subsector/+value, scenario, scenario/world
+T_MAP, MAP, region
+T_DELETE, $NICK, region/+{name;nocreate=1}sector, sector/+{name;delete=1}tech, scenario, scenario/world
+T_ROOTONLY, scenario, scenario/+{name}world
+NodeRename, NODE_RENAME
+EQUIV_TABLE,NODE_EQUIVALENCE
+T_BADCOL, $NICK, $SEC, sector/+{year}period, period/+value, period/+other, scenario, scenario/world

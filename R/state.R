@@ -19,6 +19,7 @@ horizon_flag <- function() toupper(Sys.getenv("GCAM_EXTEND_HORIZON", "FALSE")) =
 #' @return Invisibly, the list info_minaj() returns.
 #' @importFrom stats setNames
 #' @importFrom utils head
+#' @useDynLib minaj, .registration = TRUE
 #' @export
 open_minaj <- function(tree, store = nm_opt("store", file.path(tools::R_user_dir("minaj", "cache"), "minaj_store")),
                        dest = nm_opt("dest", "xml_minaj")) {

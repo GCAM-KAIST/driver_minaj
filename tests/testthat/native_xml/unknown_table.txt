@@ -1,0 +1,14 @@
+INPUT_TABLE
+Variable ID
+T_NOPE
+
+a
+1
+
+INPUT_TABLE
+Variable ID
+T_BASIC
+
+region, sector, year, value
+USA, s1, 2005, 1
+

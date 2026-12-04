@@ -1,0 +1,8 @@
+INPUT_TABLE
+Variable ID
+T_DELETE
+
+region, sector, tech
+USA, s1, t1
+USA, s1, t2
+
