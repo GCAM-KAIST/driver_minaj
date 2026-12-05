@@ -9,7 +9,7 @@ promote_minaj(files, from = NULL)
 \arguments{
 \item{files}{XML file names, e.g. "electricity_water.xml".}
 
-\item{from}{Folder holding the files (default: the open_minaj destination). A relative path is taken from
+\item{from}{Folder holding the files (default: the open_minaj() destination). A relative path is taken from
 the working directory.}
 }
 \value{

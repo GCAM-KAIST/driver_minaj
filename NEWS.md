@@ -55,11 +55,11 @@ changes, background XML writers, and the CSV outputs and data map of gcamdata's 
 
 ## Fixes
 
-- persistent_minaj: `get` without `n`; `plan` and `downstream` without targets, and `trace` and `downstream` with an
+- persistent_minaj(): `get` without `n`; `plan` and `downstream` without targets, and `trace` and `downstream` with an
   unknown name, give an error; `get` with a filter column the table lacks gives an error; row operations with several
   values, or one operation sent as an object, are read correctly; a number sent as text is a factor; `try` leaves the
   sandbox unchanged when an override is invalid; `pm` prints the whole summary line.
-- Stopping one persistent_minaj worker no longer removes the worker files another worker on the same store has written.
+- Stopping one persistent_minaj() worker no longer removes the worker files another worker on the same store has written.
 
 ## Checked
 

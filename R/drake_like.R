@@ -18,7 +18,7 @@
 #' @param write_outputs Write each table to `<outdir>/<name>.csv` as driver() does. A file whose content is
 #'   current is not written again; the folder is not cleared.
 #' @param write_xml Write XML files (default TRUE, FALSE with return_data_map_only).
-#' @param xmldir Folder for XML files (default: the folder set in open_minaj, xml_minaj/ in the gcamdata folder).
+#' @param xmldir Folder for XML files (default: the folder set in open_minaj(), xml_minaj/ in the gcamdata folder).
 #'   A relative path is taken from the working directory.
 #' @param outdir Folder for the CSV files (default: the tree's OUTPUTS_DIR, outputs/ in the gcamdata folder). A
 #'   relative path is taken from the working directory.

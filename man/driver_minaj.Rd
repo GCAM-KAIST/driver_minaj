@@ -36,7 +36,7 @@ current is not written again; the folder is not cleared.}
 
 \item{write_xml}{Write XML files (default TRUE, FALSE with return_data_map_only).}
 
-\item{xmldir}{Folder for XML files (default: the folder set in open_minaj, xml_minaj/ in the gcamdata folder).
+\item{xmldir}{Folder for XML files (default: the folder set in open_minaj(), xml_minaj/ in the gcamdata folder).
 A relative path is taken from the working directory.}
 
 \item{outdir}{Folder for the CSV files (default: the tree's OUTPUTS_DIR, outputs/ in the gcamdata folder). A

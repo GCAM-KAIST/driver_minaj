@@ -4,9 +4,9 @@
 #'
 #' @param ... XML file names ("electricity.xml"), data names ("L223.StubTechCapFactor_elec"), CSV input
 #'   names ("energy/A23.globaltech_capacity_factor") or chunk names ("module_energy_L223.electricity").
-#' @param override Named list replacing CSV inputs or data objects for this call (see variants_minaj). The
+#' @param override Named list replacing CSV inputs or data objects for this call (see variants_minaj()). The
 #'   XML is then written as <stem>_override.xml, never under the base name.
-#' @param dest Folder for XML files (default: the folder set in open_minaj, xml_minaj/ in the gcamdata folder).
+#' @param dest Folder for XML files (default: the folder set in open_minaj(), xml_minaj/ in the gcamdata folder).
 #'   A relative path is taken from the working directory.
 #' @param ask Ask before starting when the estimated time exceeds option minaj.ask_secs (default 120 s).
 #' @return Invisibly, a data frame with one row per target, or invisibly NULL when the run is declined.
@@ -214,7 +214,7 @@ debug_minaj <- function(chunk, override = list(), ask = interactive()) {
 #' loaded directly after its base file.
 #' @param config Path to a GCAM configuration file.
 #' @param files XML file names to check when config is NULL (default: all XML files of the tree).
-#' @param where Folder holding the files when config is NULL (default: the open_minaj destination). A relative
+#' @param where Folder holding the files when config is NULL (default: the open_minaj() destination). A relative
 #'   path is taken from the working directory.
 #' @return A data frame, one row per XML file: xml, results ("current" or "stale"), chunks_to_run, file
 #'   ("current", "differs", "missing" or "unknown"), est (estimated run time) and path.
@@ -286,7 +286,7 @@ status_minaj <- function(config = NULL, files = NULL, where = NULL) {
 #'
 #' Refuses a file that is not the current base result (a variant or override, or out of date).
 #' @param files XML file names, e.g. "electricity_water.xml".
-#' @param from Folder holding the files (default: the open_minaj destination). A relative path is taken from
+#' @param from Folder holding the files (default: the open_minaj() destination). A relative path is taken from
 #'   the working directory.
 #' @return Invisibly, a named logical vector: TRUE for each file copied.
 #' @export

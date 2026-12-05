@@ -14,7 +14,7 @@ horizon_flag <- function() toupper(Sys.getenv("GCAM_EXTEND_HORIZON", "FALSE")) =
 #' @param store Folder for stored results, shared by all trees (default: option minaj.store, else
 #'   file.path(tools::R_user_dir("minaj", "cache"), "minaj_store")). Created if missing. Another store than the one in
 #'   use opens the tree again with that store.
-#' @param dest Folder (relative to the gcamdata folder, or absolute) where make_minaj writes XML files
+#' @param dest Folder (relative to the gcamdata folder, or absolute) where make_minaj() writes XML files
 #'   (default: option minaj.dest, else "xml_minaj").
 #' @return Invisibly, the list info_minaj() returns.
 #' @importFrom stats setNames

@@ -11,7 +11,7 @@ status_minaj(config = NULL, files = NULL, where = NULL)
 
 \item{files}{XML file names to check when config is NULL (default: all XML files of the tree).}
 
-\item{where}{Folder holding the files when config is NULL (default: the open_minaj destination). A relative
+\item{where}{Folder holding the files when config is NULL (default: the open_minaj() destination). A relative
 path is taken from the working directory.}
 }
 \value{

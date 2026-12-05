@@ -1,4 +1,4 @@
-# driver_minaj
+# driver_minaj()
 
 minaj is a lightweight GCAM input-file maker for quick testing. It builds gcamdata outputs one chunk or one XML file
 at a time from an open R session, reusing every result whose code and inputs are unchanged. Its XML files are

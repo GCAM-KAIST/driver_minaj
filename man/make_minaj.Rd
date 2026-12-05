@@ -10,10 +10,10 @@ make_minaj(..., override = list(), dest = NULL, ask = interactive())
 \item{...}{XML file names ("electricity.xml"), data names ("L223.StubTechCapFactor_elec"), CSV input
 names ("energy/A23.globaltech_capacity_factor") or chunk names ("module_energy_L223.electricity").}
 
-\item{override}{Named list replacing CSV inputs or data objects for this call (see variants_minaj). The
+\item{override}{Named list replacing CSV inputs or data objects for this call (see variants_minaj()). The
 XML is then written as <stem>_override.xml, never under the base name.}
 
-\item{dest}{Folder for XML files (default: the folder set in open_minaj, xml_minaj/ in the gcamdata folder).
+\item{dest}{Folder for XML files (default: the folder set in open_minaj(), xml_minaj/ in the gcamdata folder).
 A relative path is taken from the working directory.}
 
 \item{ask}{Ask before starting when the estimated time exceeds option minaj.ask_secs (default 120 s).}

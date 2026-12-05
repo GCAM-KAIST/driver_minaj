@@ -17,7 +17,7 @@ open_minaj(
 file.path(tools::R_user_dir("minaj", "cache"), "minaj_store")). Created if missing. Another store than the one in
 use opens the tree again with that store.}
 
-\item{dest}{Folder (relative to the gcamdata folder, or absolute) where make_minaj writes XML files
+\item{dest}{Folder (relative to the gcamdata folder, or absolute) where make_minaj() writes XML files
 (default: option minaj.dest, else "xml_minaj").}
 }
 \value{
