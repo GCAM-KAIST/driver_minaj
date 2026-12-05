@@ -1,4 +1,4 @@
-# minaj user manual
+# driver_minaj() user manual
 
 minaj is a lightweight GCAM input-file maker for quick testing. It
 builds gcamdata outputs one chunk or one XML file at a time from an open
@@ -18,7 +18,7 @@ GCAM source tree.
 4.  [Daily use](#daily-use)
 5.  [Overrides and variant tables](#overrides-and-variant-tables)
 6.  [Add-on files](#add-on-files)
-7.  [persistent_minaj: for AI assistants and
+7.  [persistent_minaj(): for AI assistants and
     scripts](#persistent_minaj-for-ai-assistants-and-scripts)
 8.  [XML writers and Java](#xml-writers-and-java)
 9.  [What counts as a change](#what-counts-as-a-change)
@@ -271,7 +271,7 @@ earlier call at the same path is named in the message.
   the size of the larger file (0.3 GB for a 10 MB file, 7.6 GB for a 480
   MB file).
 
-## persistent_minaj: for AI assistants and scripts
+## persistent_minaj(): for AI assistants and scripts
 
 One R process keeps gcamdata loaded and answers commands, so a caller
 pays no R start-up per command.
@@ -381,8 +381,8 @@ which reads `minaj.store`, `minaj.dest` and, when `java` is not on
 | `minaj.report_siblings` | `TRUE` | [`make_minaj()`](https://gcam-kaist.github.io/driver_minaj/reference/make_minaj.md) lists the other XML files an edit changed |
 | `minaj.xml_writer` | `"native"` | `"native"`, `"java"` or `"both"`; see [XML writers and Java](#xml-writers-and-java) |
 | `minaj.java_bin` | none | Folder holding `java` (`java.exe` on Windows), used when `java` is not on `PATH` |
-| `minaj.server_ask_secs` | `300` | persistent_minaj: `make` or `addon` estimated to take longer needs `confirm` |
-| `minaj.ram_floor_gb` | `4` | persistent_minaj (`make`, `get`, `variants`) and [`addon_minaj()`](https://gcam-kaist.github.io/driver_minaj/reference/addon_minaj.md) do not run chunks while free memory is below this (GB); no function runs the XML writer below it, and [`addon_minaj()`](https://gcam-kaist.github.io/driver_minaj/reference/addon_minaj.md) compares files only above it plus about 16 times the larger file size |
+| `minaj.server_ask_secs` | `300` | persistent_minaj(): `make` or `addon` estimated to take longer needs `confirm` |
+| `minaj.ram_floor_gb` | `4` | persistent_minaj() (`make`, `get`, `variants`) and [`addon_minaj()`](https://gcam-kaist.github.io/driver_minaj/reference/addon_minaj.md) do not run chunks while free memory is below this (GB); no function runs the XML writer below it, and [`addon_minaj()`](https://gcam-kaist.github.io/driver_minaj/reference/addon_minaj.md) compares files only above it plus about 16 times the larger file size |
 | `minaj.addon_guard` | `TRUE` | [`addon_minaj()`](https://gcam-kaist.github.io/driver_minaj/reference/addon_minaj.md) adds `nocreate="1"` to the wrappers below `<world>` (not inside stub-technologies or location-info), so that, loaded without its base file, they create nothing |
 | `minaj.addon_max_ratio` | `0.5` | [`addon_minaj()`](https://gcam-kaist.github.io/driver_minaj/reference/addon_minaj.md) writes no add-on larger than this times `<stem>_override.xml` (`Inf`: always write) |
 | `minaj.addon_parse_cap_mb` | `100` | [`addon_minaj()`](https://gcam-kaist.github.io/driver_minaj/reference/addon_minaj.md) reads a file not laid out as gcamdata writes it, or one block of a file, only up to this size (MB) |

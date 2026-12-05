@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>minaj user manual • minaj</title>
+<title>driver_minaj() user manual • minaj</title>
 <script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
 <script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
-<script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="minaj user manual">
+<script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="driver_minaj() user manual">
 </head>
 <body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -50,7 +50,7 @@
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
 
-      <h1>minaj user manual</h1>
+      <h1>driver_minaj() user manual</h1>
             
       
       <small class="dont-index">Source: <a href="https://github.com/GCAM-KAIST/driver_minaj/blob/main/vignettes/minaj.Rmd" class="external-link"><code>vignettes/minaj.Rmd</code></a></small>
@@ -79,7 +79,7 @@ driver_drake()</a></li>
 <li><a href="#overrides-and-variant-tables">Overrides and variant
 tables</a></li>
 <li><a href="#add-on-files">Add-on files</a></li>
-<li><a href="#persistent_minaj-for-ai-assistants-and-scripts">persistent_minaj:
+<li><a href="#persistent_minaj-for-ai-assistants-and-scripts">persistent_minaj():
 for AI assistants and scripts</a></li>
 <li><a href="#xml-writers-and-java">XML writers and Java</a></li>
 <li><a href="#what-counts-as-a-change">What counts as a change</a></li>
@@ -451,7 +451,7 @@ for a 480 MB file).</li>
 </div>
 </div>
 <div class="section level2">
-<h2 id="persistent_minaj-for-ai-assistants-and-scripts">persistent_minaj: for AI assistants and scripts<a class="anchor" aria-label="anchor" href="#persistent_minaj-for-ai-assistants-and-scripts"></a>
+<h2 id="persistent_minaj-for-ai-assistants-and-scripts">persistent_minaj(): for AI assistants and scripts<a class="anchor" aria-label="anchor" href="#persistent_minaj-for-ai-assistants-and-scripts"></a>
 </h2>
 <p>One R process keeps gcamdata loaded and answers commands, so a caller
 pays no R start-up per command.</p>
@@ -646,14 +646,14 @@ used when <code>java</code> is not on <code>PATH</code>
 <tr class="odd">
 <td><code>minaj.server_ask_secs</code></td>
 <td><code>300</code></td>
-<td>persistent_minaj: <code>make</code> or <code>addon</code> estimated
-to take longer needs <code>confirm</code>
+<td>persistent_minaj(): <code>make</code> or <code>addon</code>
+estimated to take longer needs <code>confirm</code>
 </td>
 </tr>
 <tr class="even">
 <td><code>minaj.ram_floor_gb</code></td>
 <td><code>4</code></td>
-<td>persistent_minaj (<code>make</code>, <code>get</code>,
+<td>persistent_minaj() (<code>make</code>, <code>get</code>,
 <code>variants</code>) and <code><a href="../reference/addon_minaj.html">addon_minaj()</a></code> do not run chunks
 while free memory is below this (GB); no function runs the XML writer
 below it, and <code><a href="../reference/addon_minaj.html">addon_minaj()</a></code> compares files only above it

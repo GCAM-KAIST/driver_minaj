@@ -30,8 +30,9 @@ open_minaj(
 
 - dest:
 
-  Folder (relative to the gcamdata folder, or absolute) where make_minaj
-  writes XML files (default: option minaj.dest, else "xml_minaj").
+  Folder (relative to the gcamdata folder, or absolute) where
+  make_minaj() writes XML files (default: option minaj.dest, else
+  "xml_minaj").
 
 ## Value
 

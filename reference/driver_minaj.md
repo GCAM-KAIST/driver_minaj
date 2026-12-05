@@ -64,7 +64,7 @@ driver_minaj(
 
 - xmldir:
 
-  Folder for XML files (default: the folder set in open_minaj,
+  Folder for XML files (default: the folder set in open_minaj(),
   xml_minaj/ in the gcamdata folder). A relative path is taken from the
   working directory.
 

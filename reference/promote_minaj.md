@@ -17,7 +17,7 @@ promote_minaj(files, from = NULL)
 
 - from:
 
-  Folder holding the files (default: the open_minaj destination). A
+  Folder holding the files (default: the open_minaj() destination). A
   relative path is taken from the working directory.
 
 ## Value

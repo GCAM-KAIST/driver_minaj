@@ -29,8 +29,9 @@ status_minaj(config = NULL, files = NULL, where = NULL)
 
 - where:
 
-  Folder holding the files when config is NULL (default: the open_minaj
-  destination). A relative path is taken from the working directory.
+  Folder holding the files when config is NULL (default: the
+  open_minaj() destination). A relative path is taken from the working
+  directory.
 
 ## Value
 

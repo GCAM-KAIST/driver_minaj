@@ -20,12 +20,12 @@ make_minaj(..., override = list(), dest = NULL, ask = interactive())
 - override:
 
   Named list replacing CSV inputs or data objects for this call (see
-  variants_minaj). The XML is then written as \<stem\>\_override.xml,
+  variants_minaj()). The XML is then written as \<stem\>\_override.xml,
   never under the base name.
 
 - dest:
 
-  Folder for XML files (default: the folder set in open_minaj,
+  Folder for XML files (default: the folder set in open_minaj(),
   xml_minaj/ in the gcamdata folder). A relative path is taken from the
   working directory.
 
